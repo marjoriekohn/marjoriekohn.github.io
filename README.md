@@ -1,6 +1,6 @@
 # Marjorie Kohn's Portfolio Website
 
-Welcome to the GitHub repository for my personal portfolio website. This website showcases my professional experience, technical skills, and projects that I've worked on. The website is designed to provide a comprehensive and visually engaging overview of my work as a software developer and to serve as a platform for potential employers and collaborators to get to know me better.
+Welcome to the GitHub repository for my personal portfolio website. This website showcases projects that I've worked on. The website is designed to provide a comprehensive and visually engaging overview of my work as a bioinformatician and to serve as a platform for potential employers and collaborators to get to know me better.
 
 ## Table of Contents
 1. [Live Demo](#live-demo)
@@ -14,21 +14,19 @@ Welcome to the GitHub repository for my personal portfolio website. This website
 Visit my live portfolio website at [https://portfolio.marjoriekohn.com](https://portfolio.marjoriekohn.com).
 
 ## Features
-* **Professional Experience**: Showcases my professional journey, highlighting my work experience, roles, and responsibilities.
-* **Technical Skills**: Provides a visual representation of my key technical skills and proficiency levels.
-* **Projects**: Highlights notable projects that I've worked on, with detailed descriptions, technologies used, and links to GitHub repositories.
-* **Responsive Design**: Mobile-friendly and fully responsive design to ensure an optimal user experience across all devices.
-* **Contact**: Provides a simple and intuitive way for visitors to get in touch with me.
+The site has two sections. A landing section shows my name, my photo, and icon links to my LinkedIn profile, my GitHub profile, my Credly certifications, and my email. Below it, a projects section shows one card for each project. Each card gives a one-sentence description, icons for the languages and tools that I used, and buttons that open the repository and the live demo when the project has them. The cards stack into a single column on a phone because the layout is responsive.
 
 ## Technologies
 This portfolio website is built using the following technologies:
 * HTML5
 * CSS3
 * JavaScript
+* Font Awesome and Devicon for the icons
+* Netlify for hosting
 
 ## Contact
 
 If you have any questions or would like to discuss potential opportunities, please feel free to reach out to me via:
-* Email: [marjoriekohn@gmail.com](mailto:marjoriekohn01@gmail.com)
+* Email: [marjoriekohn@icloud.com](mailto:marjoriekohn@icloud.com)
 * LinkedIn: [linkedin.com/in/marjoriekohn](https://www.linkedin.com/in/marjoriekohn/)
 * GitHub: [github.com/marjoriekohn](https://github.com/marjoriekohn)

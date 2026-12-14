@@ -13,7 +13,7 @@ main { /* main container - projects */
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    align-items: stretch; /* cards in the same row share one height */
     max-width: 950px; /* maximum width of the grid */
     margin: 1rem;
     padding: 1rem;
@@ -41,6 +41,7 @@ p { /* project descriptions */
 
 .label { /* project label container */
     display: flex;
+    margin-top: auto; /* icons and buttons sit at the bottom of the card */
     padding: .5rem .5rem;
     justify-content: space-evenly;
 }
@@ -53,10 +54,18 @@ p { /* project descriptions */
     display: inline-block;
 }
 
+.label .shiny-icon { /* the Shiny logo is an image file because the icon sets do not have it */
+    box-sizing: content-box;
+    width: 2rem;
+    height: 2rem;
+    background: url("../img/shiny.svg") center / auto 2.3rem no-repeat; /* sized to match the font icons */
+}
+
 .project-links { /* container for project icons */
     /*padding: 1rem;*/
     display: flex;
     justify-content: center;
+    min-height: 4.4rem; /* the height of a row of buttons, so a card with no buttons keeps its icons in line */
     transition: all 1s ease;
 }
 

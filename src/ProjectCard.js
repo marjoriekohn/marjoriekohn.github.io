@@ -53,6 +53,7 @@ export class ProjectCard {
           labelElement.style.color = "#DD0031";
           break;
         case "nodejs":
+        case "node.js":
           labelElement.className = "fa-brands fa-node";
           labelElement.style.color = "#43853D";
           break;
@@ -69,8 +70,31 @@ export class ProjectCard {
           labelElement.style.color = "#4479A1";
           break;
         case "postgresql":
-          labelElement.className = "fa-solid fa-database";
+          labelElement.className = "devicon-postgresql-plain";
           labelElement.style.color = "#336791";
+          break;
+        case "shiny":
+          labelElement.className = "shiny-icon"; // an image, styled in projects.css
+          break;
+        case "supabase":
+          labelElement.className = "devicon-supabase-plain";
+          labelElement.style.color = "#249361"; // the darker green from the Supabase logo reads better on the card
+          break;
+        case "plotly":
+          labelElement.className = "devicon-plotly-plain";
+          labelElement.style.color = "#3F4F75";
+          break;
+        case "streamlit":
+          labelElement.className = "devicon-streamlit-plain";
+          labelElement.style.color = "#FF4B4B";
+          break;
+        case "typescript":
+          labelElement.className = "devicon-typescript-plain";
+          labelElement.style.color = "#3178C6";
+          break;
+        case "netlify":
+          labelElement.className = "devicon-netlify-plain";
+          labelElement.style.color = "#014847"; // the dark teal from the Netlify brand reads better on the card
           break;
         case "docker":
           labelElement.className = "fa-brands fa-docker";
@@ -88,6 +112,10 @@ export class ProjectCard {
           labelElement.className = "fa-brands fa-r-project";
           labelElement.style.color = "#4479A1";
         }
+      // the tool name shows on hover and is read by screen readers
+      labelElement.title = label;
+      labelElement.setAttribute("role", "img");
+      labelElement.setAttribute("aria-label", label);
       labelsContainer.appendChild(labelElement);
     });
     article.appendChild(labelsContainer);
@@ -95,17 +123,20 @@ export class ProjectCard {
     const projectLinks = document.createElement("section");
     projectLinks.className = "project-links";
 
-    const repoButton = document.createElement("button");
-    projectLinks.appendChild(repoButton);
-    repoButton.textContent = "Repository";
-    repoButton.onclick = () => window.open(this.repoLink, "_blank");
-    projectLinks.appendChild(repoButton);
+    // a button is only added when the project has that link
+    if (this.repoLink) {
+      const repoButton = document.createElement("button");
+      repoButton.textContent = "Repository";
+      repoButton.onclick = () => window.open(this.repoLink, "_blank");
+      projectLinks.appendChild(repoButton);
+    }
 
-    const websiteButton = document.createElement("button");
-    projectLinks.appendChild(websiteButton);
-    websiteButton.textContent = "Live Demo";
-    websiteButton.onclick = () => window.open(this.pagesLink, "_blank");
-    projectLinks.appendChild(websiteButton);
+    if (this.pagesLink) {
+      const websiteButton = document.createElement("button");
+      websiteButton.textContent = "Live Demo";
+      websiteButton.onclick = () => window.open(this.pagesLink, "_blank");
+      projectLinks.appendChild(websiteButton);
+    }
 
     article.appendChild(projectLinks);
 
